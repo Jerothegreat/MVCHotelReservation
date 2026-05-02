@@ -79,7 +79,7 @@ Your database credentials are now safely stored in the `.env` file in the root d
 
 ---
 
-## 5. Where is my old code?
+## 5. Where is the old code?
 
 Your original, procedural PHP files have been safely moved to the `legacy_app/` folder. They are isolated and kept as a backup and reference. 
 *   Visiting `localhost/.../HotelReservationSystemPintonSalve` redirects to the legacy app.
