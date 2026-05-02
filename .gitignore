@@ -1,0 +1,31 @@
+# CodeIgniter 4 .gitignore
+
+# Dependencies
+/vendor/
+
+# Writable directory
+/writable/*
+!/writable/index.html
+!/writable/.gitkeep
+
+# Environment files
+.env
+# Keep the template env file if it exists, but usually it's named 'env'
+# If you want to keep the template, uncomment the next line
+# !env
+
+# PHPUnit
+/phpunit.xml
+/.phpunit.result.cache
+
+# IDEs and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# User Guide (if present)
+/user_guide_src/
+
+# Build artifacts
+/build/
