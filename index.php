@@ -1,3 +1,3 @@
-﻿<?php
-header("Location: legacy_app/index.php");
+<?php
+header('Location: public/');
 exit;
